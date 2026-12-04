@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hibernest: Spaces, Tidy Tabs and instant sleep for Chrome</title>
+  <meta name="description" content="One-click Spaces, Tidy Tabs that can merge every window, and instant tab sleep for Chrome. Free, no account, every save checksum-verified." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="wrap top">
+    <a class="brand" href="#"><svg class="logo" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="6" fill="currentColor" /><path d="M15.6 6.2a6.4 6.4 0 1 0 2.2 9.4 5 5 0 0 1-2.2-9.4z" fill="var(--bg)" /></svg>Hibernest</a>
+    <nav><a href="#how">How it works</a><a href="#plans">Free &amp; Pro</a><a href="#compare">Compare</a><a href="#privacy">Privacy</a>
+      <button id="theme" class="ghost" aria-label="Switch light or dark theme"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" /><path d="M8 21h8M12 17v4" /></svg></button></nav>
+  </header>
+
+  <main>
+    <section class="wrap hero">
+      <div class="hero-copy">
+        <h1>Switch what you are working on in one click.</h1>
+        <p class="lead">Hibernest gives Chrome Spaces: Work, Study, Research or your own. One click swaps this window's tabs, tab groups and colours for another Space's. Tidy closes duplicate tabs and groups the rest by site, in one window or merged across all of them. Sleep frees memory the moment you ask.</p>
+        <p class="lead">Every save is checksum-verified before a single tab closes.</p>
+        <div class="cta"><a class="btn primary" href="#" aria-disabled="true" title="Not published yet">Add to Chrome (coming soon)</a><a class="btn" href="#how">How it works</a></div>
+        <p class="small"><kbd>Alt+Shift+K</kbd> jump to any tab &nbsp; <kbd>Alt+Shift+S</kbd> save and sleep</p>
+      </div>
+      <picture class="shot">
+        <source srcset="../screens/sidepanel_dark.png" media="(prefers-color-scheme: dark)" />
+        <img src="../screens/sidepanel_light.png" alt="The Hibernest side panel: jump search, Save and sleep, Spaces, and every open tab as a clickable list" width="400" height="860" />
+      </picture>
+    </section>
+
+    <section id="how" class="wrap grid3">
+      <article><h3>Spaces</h3><p>Each Space keeps its own tabs, groups and pinned tabs. Switching saves this window into its Space (verified), opens the other one, then closes the old tabs. Background tabs open asleep.</p></article>
+      <article><h3>Tidy, or merge and tidy</h3><p>Exact duplicates close (the tab you are on is kept) and loose tabs from one site go into one group, named "Wikipedia" or "Google Docs", not a hostname. Merge moves every window into this one first. Undo puts each tab back in its own window.</p></article>
+      <article><h3>Sleep, and a live tab list</h3><p>Background tabs sleep with Chrome's own discard, stay in your tab bar and wake when clicked. The side panel lists every open tab across windows: click to go there, hover to sleep or close it.</p></article>
+    </section>
+
+    <section class="wrap trust">
+      <h2>Built for the day something goes wrong</h2>
+      <ul>
+        <li><b>Save first, close second.</b> A Space switch or a merge changes nothing until the save of your tabs has been read back and its SHA-256 checksum re-checked.</li>
+        <li><b>Never an empty window.</b> The other Space opens before the old tabs close; an empty Space gets a fresh tab.</li>
+        <li><b>Last 5 good saves, always.</b> Plus the biggest session of the last 7 days, so a bad restart cannot push your real session out.</li>
+        <li><b>Damaged save? Calm fallback.</b> Hibernest uses the newest verified save and tells you in plain words.</li>
+        <li><b>Coming from OneTab, Toby or Workona?</b> Import their exports (and Session Buddy's) in one click.</li>
+      </ul>
+      <p class="small">Memory freed is an estimate: Chrome does not let extensions measure real per-tab memory.</p>
+    </section>
+
+    <section id="plans" class="wrap grid3">
+      <article><h3>Free, always</h3>
+        <ul class="small">
+          <li>Spaces with 1-click switching (up to 10)</li>
+          <li>1-click Tidy Tabs (close duplicates, group by site, merge all windows)</li>
+          <li>Instant Sleep for background tabs</li>
+          <li>Save all windows with verified checksums</li>
+          <li>Instant jump across tabs and Spaces (Alt+Shift+K)</li>
+          <li>Side panel</li>
+          <li>Import from OneTab, Session Buddy, Toby and Workona</li>
+          <li>Export everything to a file</li>
+          <li>Last 5 verified saves + 7-day safety net</li>
+        </ul></article>
+      <article><h3>Pro adds</h3>
+        <ul class="small">
+          <li>Unlimited Spaces and saved workspaces</li>
+          <li>History of up to 1,000 saves</li>
+          <li>Scheduled verified backups to a file</li>
+          <li>Auto-sleep rules (idle timer + keep-awake list)</li>
+          <li>Cleaner across all windows (duplicates + dead tabs)</li>
+          <li>Search inside every saved session</li>
+        </ul></article>
+      <article><h3>Price</h3><p>Pro is not on sale. Every Pro feature is free during the beta. Planned later: $29 one-time Founding Pass or $19/yr. The Free list stays free.</p></article>
+    </section>
+
+    <section id="compare" class="wrap">
+      <h2>How it compares</h2>
+      <p class="small">Facts copied from each product's public listing or pricing page on 1 December 2026. Numbers change; check the source.</p>
+      <div class="table-scroll">
+      <table>
+        <thead><tr><th></th><th>Hibernest</th><th>OneTab</th><th>Session Buddy</th><th>Toby</th><th>Workona</th></tr></thead>
+        <tbody>
+          <tr><th>Users (CWS)</th><td>new</td><td>2,000,000<sup>1</sup></td><td>1,000,000<sup>2</sup></td><td>300,000<sup>3</sup></td><td>200,000<sup>4</sup></td></tr>
+          <tr><th>Rating (CWS)</th><td>new</td><td>3.8 (14.6K)<sup>1</sup></td><td>3.3 (25.1K)<sup>2</sup></td><td>3.8 (3.4K)<sup>3</sup></td><td>4.3 (3.8K)<sup>4</sup></td></tr>
+          <tr><th>Free plan limit</th><td>Spaces, Tidy Tabs and Sleep free; up to 10 Spaces</td><td>No limit stated<sup>1</sup></td><td>"Access to all features is free"<sup>2</sup></td><td>"Up to 60 saved tabs"<sup>5</sup></td><td>Reviewer: "tab group limit of 5 in the free version"<sup>6</sup></td></tr>
+          <tr><th>Paid price</th><td>Planned: $29 one-time Founding Pass or $19/yr (not on sale)</td><td>none listed</td><td>none; future cloud tier<sup>2</sup></td><td>$4.50/member/mo, billed yearly ($54/yr)<sup>5</sup></td><td>Pro "Starting at $7 / month"<sup>7</sup></td></tr>
+          <tr><th>Where data lives</th><td>Your browser only</td><td>Your browser ("never transmitted")<sup>1</sup></td><td>"Everything stays local by default"<sup>2</sup></td><td>Synced: "to every computer you sign in on"<sup>3</sup></td><td>"We securely store your spaces in the cloud"<sup>4</sup></td></tr>
+          <tr><th>Imports from the others</th><td>OneTab, Session Buddy, Toby, Workona</td><td>-</td><td>15+ text/JSON formats<sup>2</sup></td><td>JSON, HTML, TXT<sup>8</sup></td><td>-</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <ol class="sources small">
+        <li>OneTab CWS listing, chromewebstore.google.com/detail/onetab/chphlpgkkbolifaimnlloiipkdnihall</li>
+        <li>Session Buddy CWS listing, chromewebstore.google.com/detail/session-buddy-tab-bookmark/edacconmaakjimmfgnblocblbcdcpbko</li>
+        <li>Toby CWS listing, chromewebstore.google.com/detail/hddnkoipeenegfoeaoibdmnaalmgkpip</li>
+        <li>Workona CWS listing, chromewebstore.google.com/detail/ailcmbgekjpnablpdkmaaccecekgdhlh</li>
+        <li>Toby pricing, gettoby.com/pricing</li>
+        <li>Workona CWS review dated Nov 20, 2026 (a user's statement, not Workona's)</li>
+        <li>Workona pricing, workona.com/pricing</li>
+        <li>Toby blog "New Feature: Import/Export", gettoby.com/blog/new-feature-importexport</li>
+      </ol>
+      <p class="small">"-" means we did not find the feature on the archived page, not that it does not exist.</p>
+    </section>
+
+    <section id="privacy" class="wrap">
+      <h2>Private by design</h2>
+      <p>No account, no server, no analytics, no ads. Site icons come from Chrome's own cache. An optional "Protect unsaved typing" check runs inside a page only if you turn it on, and nothing it sees is stored or sent.</p>
+      <p>Questions: <a href="mailto:hibernest.support@gmail.com">hibernest.support@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer class="wrap small">Hibernest 0.3 · built by one developer · <a href="privacy.html">Privacy policy</a> · <a href="support.html">Support</a> · <a href="mailto:hibernest.support@gmail.com">hibernest.support@gmail.com</a> · draft page, not published</footer>
+  <script>
+    (function () {
+      var root = document.documentElement, key = 'hn_landing_theme';
+      try { var t = localStorage.getItem(key); if (t) root.dataset.theme = t; } catch (e) {}
+      document.getElementById('theme').addEventListener('click', function () {
+        var dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+        root.dataset.theme = dark ? 'light' : 'dark';
+        try { localStorage.setItem(key, root.dataset.theme); } catch (e) {}
+      });
+    })();
+  </script>
+</body>
+</html>
