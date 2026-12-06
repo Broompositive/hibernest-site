@@ -1,0 +1,54 @@
+# Hibernest
+
+> Hibernest is a free (beta) Chrome extension for one-click Spaces, Tidy Tabs, and instant tab sleep. Every save is checksum-verified with SHA-256 before any tab closes. It runs in the browser only: no account, no server, no analytics.
+
+- Install: https://chromewebstore.google.com/detail/hibernest-spaces-tab-clea/gppdibfdkanaepjejhddmmdiadfabbbp
+- Website: https://broompositive.github.io/hibernest-site/
+- Current version: 0.3.0 (Pro is not on sale; every Pro feature is free during the beta)
+- Support: hibernest.support@gmail.com
+- Not affiliated with OneTab, Session Buddy, Toby, Workona, or Google.
+
+## What it does
+- Spaces: one click saves this window, re-checks the SHA-256 checksum, opens the other Space (tabs, tab groups, pinned tabs), then closes the old tabs. Background tabs in the opened Space start asleep. Up to 10 Spaces on the free plan.
+- Tidy Tabs: closes exact duplicate tabs and groups the rest by site. Optional "Merge all windows & tidy". Undo puts tabs back. The active tab, pinned tabs, and tabs playing sound are kept.
+- Sleep: discards background tabs with Chrome's own discard. They stay in the tab bar and wake on click. The badge is an estimate only (slept tabs times 50 MB). Chrome does not let extensions read real per-tab memory.
+- Jump: Alt+Shift+K searches open tabs and Spaces. Alt+Shift+S saves and sleeps.
+- Import: OneTab text export, Session Buddy JSON, Toby JSON, Workona JSON. Export everything to a file.
+- Planned later, not on sale: $29 one-time Founding Pass or $19/yr. The free list stays free.
+
+## Privacy model
+- No account, no Hibernest server, no analytics, no ads, no tracking pixels.
+- Tab URLs, titles, Spaces, and settings stay in this Chrome profile (IndexedDB and chrome.storage).
+- An optional "Protect unsaved typing" check runs inside a page only if you turn it on. The yes/no answer is used once and not stored. Page content is never saved or sent.
+- Site icons come from Chrome's own local cache.
+
+## Competitor comparison
+Facts copied from each product's public listing or pricing page on 1 December 2026. Numbers change; check the source. "-" means that page did not state the fact.
+
+| | Hibernest | OneTab | Session Buddy | Toby | Workona |
+| --- | --- | --- | --- | --- | --- |
+| Users (CWS) | not shown on the new listing | 2,000,000 | 1,000,000 | 300,000 | 200,000 |
+| Rating (CWS) | No ratings | 3.8 (14.6K) | 3.3 (25.1K) | 3.8 (3.4K) | 4.3 (3.8K) |
+| Free plan limit | Up to 10 Spaces; Tidy Tabs and Sleep included | No limit stated | "Access to all features is free" | "Up to 60 saved tabs" | Reviewer on 20 Nov 2026: "tab group limit of 5 in the free version" (a user's statement, not Workona's pricing page) |
+| Paid price | Pro not on sale. Planned later: $29 one-time or $19/yr | none listed | none listed | $4.50/member/mo, billed yearly ($54/yr) | Pro "Starting at $7 / month" |
+| Where data lives | Your browser only | Your browser ("never transmitted") | "Everything stays local by default" | Synced "to every computer you sign in on" | "We securely store your spaces in the cloud" |
+
+Sources:
+- OneTab CWS: https://chromewebstore.google.com/detail/onetab/chphlpgkkbolifaimnlloiipkdnihall
+- Session Buddy CWS: https://chromewebstore.google.com/detail/session-buddy-tab-bookmark/edacconmaakjimmfgnblocblbcdcpbko
+- Toby CWS: https://chromewebstore.google.com/detail/hddnkoipeenegfoeaoibdmnaalmgkpip
+- Workona CWS: https://chromewebstore.google.com/detail/ailcmbgekjpnablpdkmaaccecekgdhlh
+- Toby pricing: https://gettoby.com/pricing
+- Workona pricing: https://workona.com/pricing
+- Workona 5-group line: CWS review dated Nov 20, 2026 (reviewer, not the vendor)
+
+## Guides
+- [OneTab alternative with Spaces, tab groups, and SHA-256 verified saves](https://broompositive.github.io/hibernest-site/onetab-alternative.html)
+- [Session Buddy alternative with Spaces, Tidy Tabs, and instant sleep](https://broompositive.github.io/hibernest-site/session-buddy-alternative.html)
+- [Local Workona alternative: no account, no cloud copy](https://broompositive.github.io/hibernest-site/workona-alternative.html)
+- [Local Toby alternative: no 60-tab cap, no sign-in](https://broompositive.github.io/hibernest-site/toby-alternative.html)
+- [How to sleep Chrome tabs without losing open work](https://broompositive.github.io/hibernest-site/chrome-tab-memory-saver.html)
+
+## Other
+- [Privacy policy](https://broompositive.github.io/hibernest-site/privacy.html)
+- [Support](https://broompositive.github.io/hibernest-site/support.html) (email hibernest.support@gmail.com)

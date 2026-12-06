@@ -6,11 +6,27 @@
   <title>Hibernest: Spaces, Tidy Tabs and instant sleep for Chrome</title>
   <meta name="description" content="One-click Spaces, Tidy Tabs that can merge every window, and instant tab sleep for Chrome. Free, no account, every save checksum-verified." />
   <link rel="stylesheet" href="style.css" />
+
+<!-- seo:start -->
+<link rel="canonical" href="https://broompositive.github.io/hibernest-site/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hibernest">
+<meta property="og:title" content="Hibernest: Spaces, Tidy Tabs and instant sleep for Chrome">
+<meta property="og:description" content="One-click Spaces, Tidy Tabs that can merge every window, and instant tab sleep for Chrome. Free, no account, every save checksum-verified.">
+<meta property="og:url" content="https://broompositive.github.io/hibernest-site/">
+<meta property="og:image" content="https://broompositive.github.io/hibernest-site/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hibernest: Spaces, Tidy Tabs and instant sleep for Chrome">
+<meta name="twitter:description" content="One-click Spaces, Tidy Tabs that can merge every window, and instant tab sleep for Chrome. Free, no account, every save checksum-verified.">
+<meta name="twitter:image" content="https://broompositive.github.io/hibernest-site/og.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Hibernest", "description": "One-click Spaces, Tidy Tabs that can merge every window, and instant tab sleep for Chrome. Free, no account, every save checksum-verified.", "url": "https://broompositive.github.io/hibernest-site/", "downloadUrl": "https://chromewebstore.google.com/detail/hibernest-spaces-tab-clea/gppdibfdkanaepjejhddmmdiadfabbbp", "installUrl": "https://chromewebstore.google.com/detail/hibernest-spaces-tab-clea/gppdibfdkanaepjejhddmmdiadfabbbp", "applicationCategory": "BrowserApplication", "applicationSubCategory": "Tab manager", "operatingSystem": "Chrome", "browserRequirements": "Requires Google Chrome", "softwareVersion": "0.3.0", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free during beta. Pro is not on sale. Planned later: $29 one-time Founding Pass or $19/yr."}, "featureList": ["One-click Spaces with tab groups, colours, and pinned tabs", "SHA-256 checksum verified before any tab closes", "Tidy Tabs: close duplicates, group by site, merge all windows", "Instant sleep via Chrome discard; tabs stay in the tab bar", "Import from OneTab, Session Buddy, Toby, and Workona", "No account, no server, no analytics"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Hibernest free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Spaces (up to 10), Tidy Tabs, and instant Sleep are free. Pro is not on sale. Every Pro feature is free during the beta. Planned later: a $29 one-time Founding Pass or $19 a year. The free list stays free."}}, {"@type": "Question", "name": "Does Hibernest need an account?", "acceptedAnswer": {"@type": "Answer", "text": "No. There is no account, no server, and no analytics. Saves stay in your Chrome profile on this computer."}}, {"@type": "Question", "name": "Will a Space switch close tabs before they are saved?", "acceptedAnswer": {"@type": "Answer", "text": "No. Hibernest writes the save, reads it back, and re-checks the SHA-256 checksum before it closes any tab. If that check fails, nothing is closed."}}, {"@type": "Question", "name": "How much memory does Sleep free?", "acceptedAnswer": {"@type": "Answer", "text": "The badge is an estimate: tabs put to sleep times 50 MB. Chrome does not let an extension measure real per-tab memory. For exact figures, open Chrome's Task Manager with Shift+Esc."}}]}</script>
+<!-- seo:end -->
 </head>
 <body>
   <header class="wrap top">
     <a class="brand" href="#"><svg class="logo" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="6" fill="currentColor" /><path d="M15.6 6.2a6.4 6.4 0 1 0 2.2 9.4 5 5 0 0 1-2.2-9.4z" fill="var(--bg)" /></svg>Hibernest</a>
-    <nav><a href="#how">How it works</a><a href="#plans">Free &amp; Pro</a><a href="#compare">Compare</a><a href="#privacy">Privacy</a>
+    <nav><a href="#how">How it works</a><a href="#plans">Free &amp; Pro</a><a href="#compare">Compare</a><a href="#guides">Guides</a><a href="#privacy">Privacy</a>
       <button id="theme" class="ghost" aria-label="Switch light or dark theme"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" /><path d="M8 21h8M12 17v4" /></svg></button></nav>
   </header>
 
@@ -20,12 +36,12 @@
         <h1>Switch what you are working on in one click.</h1>
         <p class="lead">Hibernest gives Chrome Spaces: Work, Study, Research or your own. One click swaps this window's tabs, tab groups and colours for another Space's. Tidy closes duplicate tabs and groups the rest by site, in one window or merged across all of them. Sleep frees memory the moment you ask.</p>
         <p class="lead">Every save is checksum-verified before a single tab closes.</p>
-        <div class="cta"><a class="btn primary" href="#" aria-disabled="true" title="Not published yet">Add to Chrome (coming soon)</a><a class="btn" href="#how">How it works</a></div>
+        <div class="cta"><a class="btn primary" href="https://chromewebstore.google.com/detail/hibernest-spaces-tab-clea/gppdibfdkanaepjejhddmmdiadfabbbp">Add to Chrome</a><a class="btn" href="#how">How it works</a></div>
         <p class="small"><kbd>Alt+Shift+K</kbd> jump to any tab &nbsp; <kbd>Alt+Shift+S</kbd> save and sleep</p>
       </div>
       <picture class="shot">
-        <source srcset="../screens/sidepanel_dark.png" media="(prefers-color-scheme: dark)" />
-        <img src="../screens/sidepanel_light.png" alt="The Hibernest side panel: jump search, Save and sleep, Spaces, and every open tab as a clickable list" width="400" height="860" />
+        <source srcset="img/sidepanel_dark.png" media="(prefers-color-scheme: dark)" />
+        <img src="img/sidepanel_light.png" alt="The Hibernest side panel: jump search, Save and sleep, Spaces, and every open tab as a clickable list" width="400" height="860" />
       </picture>
     </section>
 
@@ -106,9 +122,33 @@
       <p>No account, no server, no analytics, no ads. Site icons come from Chrome's own cache. An optional "Protect unsaved typing" check runs inside a page only if you turn it on, and nothing it sees is stored or sent.</p>
       <p>Questions: <a href="mailto:hibernest.support@gmail.com">hibernest.support@gmail.com</a></p>
     </section>
+
+    <section id="guides" class="wrap">
+      <h2>Guides</h2>
+      <ul>
+        <li><a href="onetab-alternative.html">OneTab alternative with Spaces, tab groups, and verified saves</a></li>
+        <li><a href="session-buddy-alternative.html">Session Buddy alternative with Spaces, Tidy Tabs, and instant sleep</a></li>
+        <li><a href="workona-alternative.html">Local Workona alternative with no account and no cloud copy</a></li>
+        <li><a href="toby-alternative.html">Local Toby alternative with no 60-tab cap and no sign-in</a></li>
+        <li><a href="chrome-tab-memory-saver.html">How to sleep Chrome tabs without closing your work</a></li>
+      </ul>
+    </section>
+    <!-- faq:start -->
+<section id="faq" class="wrap"><h2>Frequently asked questions</h2>
+<h3>Is Hibernest free?</h3>
+<p>Yes. Spaces (up to 10), Tidy Tabs, and instant Sleep are free. Pro is not on sale. Every Pro feature is free during the beta. Planned later: a $29 one-time Founding Pass or $19 a year. The free list stays free.</p>
+<h3>Does Hibernest need an account?</h3>
+<p>No. There is no account, no server, and no analytics. Saves stay in your Chrome profile on this computer.</p>
+<h3>Will a Space switch close tabs before they are saved?</h3>
+<p>No. Hibernest writes the save, reads it back, and re-checks the SHA-256 checksum before it closes any tab. If that check fails, nothing is closed.</p>
+<h3>How much memory does Sleep free?</h3>
+<p>The badge is an estimate: tabs put to sleep times 50 MB. Chrome does not let an extension measure real per-tab memory. For exact figures, open Chrome's Task Manager with Shift+Esc.</p>
+</section>
+<!-- faq:end -->
+<!-- faq-anchor -->
   </main>
 
-  <footer class="wrap small">Hibernest 0.3 · built by one developer · <a href="privacy.html">Privacy policy</a> · <a href="support.html">Support</a> · <a href="mailto:hibernest.support@gmail.com">hibernest.support@gmail.com</a> · draft page, not published</footer>
+  <footer class="wrap small">Hibernest 0.3.0 · built by one developer · <a href="privacy.html">Privacy policy</a> · <a href="support.html">Support</a> · <a href="mailto:hibernest.support@gmail.com">hibernest.support@gmail.com</a> · <a href="https://chromewebstore.google.com/detail/hibernest-spaces-tab-clea/gppdibfdkanaepjejhddmmdiadfabbbp">Chrome Web Store</a></footer>
   <script>
     (function () {
       var root = document.documentElement, key = 'hn_landing_theme';
